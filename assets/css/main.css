@@ -13685,6 +13685,21 @@ html[data-theme="dark"] .footer-skyline .skyline-fill,
   background: none !important;
 }
 
+#admission-hero .ar-student-outer-arch {
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  bottom: 0;
+  width: 112%;
+  height: 108%;
+  border: 1px solid rgba(31, 58, 122, 0.45);
+  border-bottom: 0;
+  border-radius: 999px 999px 0 0;
+  z-index: 0;
+  pointer-events: none;
+  box-sizing: border-box;
+}
+
 #admission-hero .ar-student-arch-frame {
   position: relative !important;
   width: 100% !important;
@@ -13692,15 +13707,17 @@ html[data-theme="dark"] .footer-skyline .skyline-fill,
   display: flex !important;
   align-items: flex-end !important;
   justify-content: center !important;
-  border-radius: 0 !important;
-  background: none !important;
-  border: none !important;
+  border-radius: 999px 999px 0 0 !important;
+  background: rgba(31, 58, 122, 0.03) !important;
+  border: 1.5px solid rgba(31, 58, 122, 0.85) !important;
+  border-bottom: none !important;
   box-shadow: none !important;
   backdrop-filter: none !important;
   -webkit-backdrop-filter: none !important;
-  overflow: visible !important;
+  overflow: hidden !important;
   padding: 0 !important;
   margin: 0 !important;
+  z-index: 1;
 }
 
 #admission-hero .ar-student-hero-img {
@@ -13928,19 +13945,35 @@ html[data-theme="dark"] .footer-skyline .skyline-fill,
     box-shadow: none !important;
   }
 
+  #admission-hero .ar-student-outer-arch {
+    width: calc(100% + 14px) !important;
+    height: calc(100% + 10px) !important;
+  }
+
   #admission-hero .ar-student-arch-frame {
     position: relative !important;
     width: 100% !important;
-    height: 100% !important;
+    height: auto !important;
     display: flex !important;
     align-items: flex-end !important;
     justify-content: center !important;
     margin: 0 auto !important;
-    padding: 0 !important;
-    border: none !important;
-    background: none !important;
+    padding: 28px 12px 0 !important;
+    border-radius: 999px 999px 0 0 !important;
+    border: 1.5px solid rgba(31, 58, 122, 0.85) !important;
+    border-bottom: none !important;
+    background: rgba(31, 58, 122, 0.03) !important;
     box-shadow: none !important;
+    overflow: hidden !important;
     line-height: 0 !important;
+    z-index: 1 !important;
+  }
+
+  #admission-hero .ar-student-hero-img {
+    width: 100% !important;
+    height: auto !important;
+    max-height: none !important;
+    object-fit: contain !important;
   }
 
   #admission-hero .ar-student-arch-frame picture {
@@ -14040,19 +14073,28 @@ html[data-theme="dark"] .footer-skyline .skyline-fill,
     order: unset !important;
   }
 
+  #admission-hero .ar-student-outer-arch {
+    width: calc(100% + 14px) !important;
+    height: calc(100% + 10px) !important;
+  }
+
   #admission-hero .ar-student-arch-frame {
     position: relative !important;
     width: 100% !important;
-    height: 100% !important;
+    height: auto !important;
     display: flex !important;
     justify-content: center !important;
-    align-items: flex-start !important;
+    align-items: flex-end !important;
     margin: 0 auto !important;
-    padding: 0 !important;
-    border: none !important;
-    background: none !important;
+    padding: 28px 12px 0 !important;
+    border-radius: 999px 999px 0 0 !important;
+    border: 1.5px solid rgba(31, 58, 122, 0.85) !important;
+    border-bottom: none !important;
+    background: rgba(31, 58, 122, 0.03) !important;
     box-shadow: none !important;
+    overflow: hidden !important;
     line-height: 0 !important;
+    z-index: 1 !important;
   }
 
   #admission-hero .ar-student-arch-frame picture {
