@@ -1,0 +1,10 @@
+.git
+.gitignore
+.agent
+.agents
+.temp_taste_skill
+README.md
+*.md
+wrangler.jsonc
+tests
+server.py
