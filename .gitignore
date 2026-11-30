@@ -24,3 +24,4 @@ tests/menu/node_modules/
 tests/menu/test-results/
 tests/menu/playwright-report/
 
+.temp_taste_skill/
