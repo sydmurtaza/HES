@@ -16224,7 +16224,7 @@ body.reel-viewer-open {
 .cl-slide-video {
   width: 100%;
   height: 100%;
-  object-fit: cover;
+  object-fit: contain;
   max-height: 100dvh;
 }
 
@@ -16948,5 +16948,87 @@ button.cl-mute:focus-visible,
   .vm-reveal-word {
     color: #FFFFFF;
     transition: none;
+  }
+}
+
+.cl-mobile-fs-wrap,
+.cl-exit-fs-btn {
+  display: none;
+}
+
+#clStage.is-landscape-fs {
+  position: fixed !important;
+  top: 50% !important;
+  left: 50% !important;
+  width: 100vh !important;
+  height: 100vw !important;
+  max-width: none !important;
+  max-height: none !important;
+  transform: translate(-50%, -50%) rotate(90deg) !important;
+  z-index: 99999 !important;
+  background: #000000 !important;
+  border-radius: 0 !important;
+  margin: 0 !important;
+}
+
+#clStage.is-landscape-fs .cl-stage-video {
+  width: 100% !important;
+  height: 100% !important;
+  object-fit: contain !important;
+}
+
+#clStage.is-landscape-fs .cl-exit-fs-btn {
+  display: inline-flex !important;
+  position: absolute;
+  top: 16px;
+  right: 16px;
+  z-index: 20;
+  align-items: center;
+  gap: 6px;
+  padding: 8px 14px;
+  border-radius: 999px;
+  background: rgba(20, 33, 61, 0.85);
+  border: 1px solid rgba(255, 255, 255, 0.28);
+  color: #FFFFFF;
+  font-size: 13px;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+@media (max-width: 768px) {
+  .cl-stage {
+    background: #000000 !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+  }
+
+  .cl-stage-video {
+    object-fit: contain !important;
+    width: 100% !important;
+    height: 100% !important;
+    max-width: 100% !important;
+    max-height: 100% !important;
+  }
+
+  .cl-mobile-fs-wrap {
+    display: flex;
+    justify-content: center;
+    margin-top: 12px;
+    width: 100%;
+  }
+
+  .cl-mobile-fs-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 10px 20px;
+    border-radius: 999px;
+    background: rgba(20, 33, 61, 0.9);
+    border: 1px solid rgba(255, 255, 255, 0.22);
+    color: #FFFFFF;
+    font-size: 14px;
+    font-weight: 500;
+    cursor: pointer;
   }
 }
