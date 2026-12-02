@@ -762,6 +762,40 @@ const siteContent = {
         videoSrc: "media/cl_team_huddle.mp4",
         posterSrc: "media/poster_team_huddle.jpg",
         isPortrait: false
+      },
+      {
+        id: "campus-life-highlights-1",
+        category: "sports-week",
+        categoryLabelEn: "Sports Week",
+        categoryLabelUr: "اسپورٹس ویک",
+        badgeEn: "CAMPUS REEL · HIGHLIGHTS",
+        badgeUr: "کیمپس ریل · جھلکیاں",
+        titleEn: "Campus Life Highlights I",
+        titleUr: "کیمپس لائف جھلکیاں ۱",
+        duration: "0:30",
+        durationSeconds: 30,
+        descriptionEn: "Memorable moments of student energy, teamwork, and campus spirit at Hadi Education System Balkasar.",
+        descriptionUr: "ہادی ایجوکیشن سسٹم بلکسر میں طلباء کے جوش و خروش اور ہم نصابی سرگرمیوں کے یادگار لمحات۔",
+        videoSrc: "media/cl_reel_campus_life_1.mp4",
+        posterSrc: "media/poster_campus_life_1.jpg",
+        isPortrait: false
+      },
+      {
+        id: "campus-life-highlights-2",
+        category: "athletic-spirit",
+        categoryLabelEn: "Athletic Spirit",
+        categoryLabelUr: "کھیل کا جذبہ",
+        badgeEn: "CAMPUS REEL · HIGHLIGHTS",
+        badgeUr: "کیمپس ریل · جھلکیاں",
+        titleEn: "Campus Life Highlights II",
+        titleUr: "کیمپس لائف جھلکیاں ۲",
+        duration: "0:45",
+        durationSeconds: 45,
+        descriptionEn: "Students in action across campus grounds—celebrating discipline, brotherhood, and athletic excellence.",
+        descriptionUr: "کیمپس کے میدانوں میں طلباء کی سرگرمیاں—نظم و ضبط، اخوت اور کھیلوں میں عمدہ کارکردگی کا مظاہرہ۔",
+        videoSrc: "media/cl_reel_campus_life_2.mp4",
+        posterSrc: "media/poster_campus_life_2.jpg",
+        isPortrait: false
       }
     ]
   }
