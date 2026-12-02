@@ -11235,7 +11235,18 @@ html:not(.js) .bd-noscript-stack {
   }
 
   .cl-moments-nav {
-    display: none; /* Touch swipe utilized on mobile */
+    display: flex;
+    width: 40px;
+    height: 40px;
+    top: 38%;
+  }
+
+  .cl-moments-prev {
+    left: 10px;
+  }
+
+  .cl-moments-next {
+    right: 10px;
   }
 }
 
